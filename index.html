@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Movies & Web Series Hub | Join Telegram</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVerse VIP | Premium Movies & Web Series Hub</title>
   <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Meta Pixel Code (Apni Pixel ID yahan dalein agar zaroorat ho) -->
@@ -22,86 +22,300 @@
   <!-- End Meta Pixel Code -->
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+    
     body {
-      font-family: 'Poppins', sans-serif;
-      background: radial-gradient(circle at top, #1f1218 0%, #09090b 100%);
-      height: 100dvh;
-      overflow: hidden;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #070709;
+      color: #f8fafc;
     }
-    @keyframes pulse-btn {
-      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 158, 217, 0.7); }
-      50% { transform: scale(1.03); box-shadow: 0 0 22px 5px rgba(34, 158, 217, 0.45); }
+
+    .brand-font {
+      font-family: 'Cinzel', serif;
     }
-    .tg-btn {
-      background: linear-gradient(135deg, #2AABEE 0%, #229ED9 100%);
-      animation: pulse-btn 2s infinite;
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fde68a 0%, #f59e0b 50%, #d97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.16) 0%, rgba(225, 29, 72, 0.08) 40%, rgba(7, 7, 9, 1) 80%);
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(42, 171, 238, 0.65);
+        transform: scale(1);
+      }
+      50% {
+        box-shadow: 0 0 28px 6px rgba(42, 171, 238, 0.35);
+        transform: scale(1.02);
+      }
+    }
+
+    .tg-btn-premium {
+      background: linear-gradient(135deg, #2AABEE 0%, #1d8ec9 100%);
+      animation: pulse-glow 2.4s infinite;
+    }
+
+    .glass-card {
+      background: rgba(24, 24, 27, 0.65);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
   </style>
 </head>
-<body class="text-white flex items-center justify-center p-4 select-none">
+<body class="antialiased selection:bg-amber-500 selection:text-black">
 
-  <div class="w-full max-w-sm bg-zinc-900/90 border border-zinc-800 rounded-3xl p-6 text-center shadow-2xl backdrop-blur-md">
-    
-    <!-- Logo / Icon Placeholder -->
-    <div class="relative w-24 h-24 mx-auto mb-4">
-      <div class="w-full h-full rounded-full bg-gradient-to-tr from-rose-600 to-amber-500 p-1 shadow-lg">
-        <!-- Apna Logo lagane ke liye niche diye gaye img tag ka src badlein -->
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <!-- Apna Logo yahan badlein -->
         <img 
           src="https://cdn-icons-png.flaticon.com/512/2503/2503508.png" 
-          alt="Movie Hub Logo" 
-          class="w-full h-full object-cover rounded-full bg-zinc-900 p-2.5"
+          alt="CineVerse VIP Logo" 
+          class="w-9 h-9 rounded-full border border-amber-500/60 p-1 bg-zinc-900"
         />
+        <div>
+          <span class="brand-font font-bold text-base sm:text-lg tracking-wider gold-gradient-text">CINEVERSE VIP</span>
+          <span class="hidden sm:inline-block ml-2 text-[10px] uppercase tracking-widest bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2 py-0.5 rounded-full">Official Hub</span>
+        </div>
       </div>
-      <span class="absolute bottom-0 right-0 bg-rose-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full border-2 border-zinc-900">
-        HD
-      </span>
+
+      <a 
+        href="https://t.me/+uE2l0e7MYGI4NjJl" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }"
+        class="bg-sky-500 hover:bg-sky-400 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full flex items-center gap-1.5 transition"
+      >
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        <span>Join Now</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-glow pt-10 pb-14 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      
+      <!-- Premium Badge -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-medium mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span>4K Ultra HD • Dual Audio • Instant Direct Links</span>
+      </div>
+
+      <!-- Main Logo Emblem -->
+      <div class="relative w-28 h-28 mx-auto mb-6">
+        <div class="w-full h-full rounded-full bg-gradient-to-tr from-amber-500 via-rose-600 to-amber-300 p-1 shadow-2xl shadow-amber-500/20">
+          <!-- Apni Brand Logo image yahan badlein -->
+          <img 
+            src="https://cdn-icons-png.flaticon.com/512/2503/2503508.png" 
+            alt="Channel Logo" 
+            class="w-full h-full object-cover rounded-full bg-zinc-950 p-3"
+          />
+        </div>
+        <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-500 to-yellow-400 text-black text-[10px] font-extrabold px-3 py-0.5 rounded-full uppercase tracking-wider shadow-md">
+          VIP Access
+        </span>
+      </div>
+
+      <!-- Headline -->
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-4">
+        Har Nayi <span class="gold-gradient-text">Blockbuster Movie</span> Aur Web Series Ab Ek Jagah
+      </h1>
+
+      <p class="text-sm sm:text-base text-zinc-400 max-w-xl mx-auto mb-8 leading-relaxed">
+        Theatre release ke turant baad latest Bollywood, Hollywood, South Hindi Dubbed movies aur trending OTT web series seedha apne phone par paayein — bina kisi fake link ya popup ke.
+      </p>
+
+      <!-- Primary Telegram CTA -->
+      <div class="max-w-md mx-auto">
+        <a 
+          href="https://t.me/+uE2l0e7MYGI4NjJl" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }"
+          class="tg-btn-premium w-full py-4 px-6 rounded-2xl font-bold text-base sm:text-lg text-white flex items-center justify-center gap-3 transition active:scale-95"
+        >
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span>Join Official Telegram Channel</span>
+        </a>
+        <p class="text-xs text-zinc-500 mt-3">
+          100% Free Membership • Limited Backup Seats Available
+        </p>
+      </div>
+
+      <!-- Trust Stats Bar -->
+      <div class="grid grid-cols-3 gap-3 max-w-lg mx-auto mt-10 pt-8 border-t border-white/10">
+        <div>
+          <div class="text-xl sm:text-2xl font-extrabold text-white">50K+</div>
+          <div class="text-[11px] sm:text-xs text-zinc-400">Active Members</div>
+        </div>
+        <div class="border-x border-white/10">
+          <div class="text-xl sm:text-2xl font-extrabold gold-gradient-text">4K / 1080p</div>
+          <div class="text-[11px] sm:text-xs text-zinc-400">Crystal Quality</div>
+        </div>
+        <div>
+          <div class="text-xl sm:text-2xl font-extrabold text-emerald-400">Daily</div>
+          <div class="text-[11px] sm:text-xs text-zinc-400">New Uploads</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Categories Showcase Section -->
+  <section class="py-12 px-4 max-w-5xl mx-auto">
+    <div class="text-center mb-8">
+      <span class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Unlimited Library</span>
+      <h2 class="text-2xl sm:text-3xl font-bold mt-1">Channel Par Kya Milega?</h2>
     </div>
 
-    <!-- Heading -->
-    <h1 class="text-xl font-bold tracking-tight text-white mb-1">
-      CineVerse Movie Hub
-    </h1>
-    <p class="text-xs text-rose-400 font-medium mb-4">
-      Latest Movies • Web Series • South Hindi Dubbed
-    </p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- Card 1 -->
+      <div class="glass-card rounded-2xl p-5 hover:border-amber-500/40 transition">
+        <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center text-lg font-bold mb-3">
+          🎬
+        </div>
+        <h3 class="font-bold text-base mb-1">Latest Bollywood</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Nayi theatrical releases aur hit Hindi movies HD print mein sabse pehle.
+        </p>
+      </div>
 
-    <!-- Short Key Points -->
-    <div class="bg-zinc-800/70 border border-zinc-700/50 rounded-2xl p-3.5 mb-5 text-left space-y-2.5 text-xs text-zinc-200">
-      <div class="flex items-center gap-2.5">
-        <span class="text-amber-400 font-bold">✓</span>
-        <span>All New Bollywood & Hollywood Releases</span>
+      <!-- Card 2 -->
+      <div class="glass-card rounded-2xl p-5 hover:border-amber-500/40 transition">
+        <div class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center text-lg font-bold mb-3">
+          🔥
+        </div>
+        <h3 class="font-bold text-base mb-1">South Hindi Dubbed</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Tamil, Telugu, Kannada aur Malayalam blockbusters original Hindi dubbing ke saath.
+        </p>
       </div>
-      <div class="flex items-center gap-2.5">
-        <span class="text-amber-400 font-bold">✓</span>
-        <span>Trending Web Series in 480p, 720p & 1080p</span>
+
+      <!-- Card 3 -->
+      <div class="glass-card rounded-2xl p-5 hover:border-amber-500/40 transition">
+        <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-lg font-bold mb-3">
+          📺
+        </div>
+        <h3 class="font-bold text-base mb-1">Trending Web Series</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Sabhi popular OTT platforms ke saare episodes ek single zip aur direct link mein.
+        </p>
       </div>
-      <div class="flex items-center gap-2.5">
-        <span class="text-amber-400 font-bold">✓</span>
-        <span>Fast Direct Links • No Extra Ads</span>
+
+      <!-- Card 4 -->
+      <div class="glass-card rounded-2xl p-5 hover:border-amber-500/40 transition">
+        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg font-bold mb-3">
+          🌍
+        </div>
+        <h3 class="font-bold text-base mb-1">Hollywood Dual Audio</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Action, Sci-Fi aur Thriller Hollywood movies Hindi + English audio track ke saath.
+        </p>
       </div>
     </div>
+  </section>
 
-    <!-- Main Telegram CTA Button -->
-    <a 
-      href="https://t.me/+uE2l0e7MYGI4NjJl" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }"
-      class="tg-btn w-full py-3.5 px-5 rounded-2xl font-semibold text-base text-white flex items-center justify-center gap-2.5 transition active:scale-95"
-    >
-      <!-- Telegram SVG Icon -->
-      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-      </svg>
-      <span>Join Telegram Channel</span>
-    </a>
+  <!-- Premium Features Strip -->
+  <section class="py-10 px-4 max-w-4xl mx-auto">
+    <div class="glass-card rounded-3xl p-6 sm:p-8 border border-amber-500/20">
+      <h2 class="text-xl sm:text-2xl font-bold text-center mb-6">
+        Hamara Channel Baakiyon Se Alag Kyun Hai?
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+        <div class="flex items-start gap-3 bg-white/[0.03] p-3.5 rounded-xl">
+          <span class="text-amber-400 font-bold mt-0.5">✦</span>
+          <div>
+            <h4 class="font-semibold text-white">Multiple Quality Options</h4>
+            <p class="text-xs text-zinc-400 mt-0.5">Apne data ke hisab se 480p, 720p, 1080p HEVC aur 4K files chunein.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-white/[0.03] p-3.5 rounded-xl">
+          <span class="text-amber-400 font-bold mt-0.5">✦</span>
+          <div>
+            <h4 class="font-semibold text-white">Direct Telegram Files</h4>
+            <p class="text-xs text-zinc-400 mt-0.5">Koi third-party shortener ya pareshan karne wale ads nahi.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-white/[0.03] p-3.5 rounded-xl">
+          <span class="text-amber-400 font-bold mt-0.5">✦</span>
+          <div>
+            <h4 class="font-semibold text-white">On-Demand Movie Request</h4>
+            <p class="text-xs text-zinc-400 mt-0.5">Apni pasandida movie ka naam bhejein aur 24 ghante mein link paayein.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 bg-white/[0.03] p-3.5 rounded-xl">
+          <span class="text-amber-400 font-bold mt-0.5">✦</span>
+          <div>
+            <h4 class="font-semibold text-white">Fast Cloud Streaming</h4>
+            <p class="text-xs text-zinc-400 mt-0.5">Download kiye bina direct online watch aur high-speed download support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer Note -->
-    <p class="text-[11px] text-zinc-400 mt-3.5">
-      Free Entertainment Channel • Instant Access
-    </p>
-  </div>
+  <!-- 3-Step Join Guide -->
+  <section class="py-10 px-4 max-w-4xl mx-auto text-center">
+    <h2 class="text-xl sm:text-2xl font-bold mb-6">Sirf 3 Step Mein Join Karein</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div class="glass-card p-5 rounded-2xl">
+        <div class="w-8 h-8 rounded-full bg-amber-500 text-black font-bold text-sm flex items-center justify-center mx-auto mb-3">1</div>
+        <h3 class="font-semibold text-sm mb-1">Button Par Click Karein</h3>
+        <p class="text-xs text-zinc-400">Niche diye gaye "Join Telegram Channel" button ko dabayein.</p>
+      </div>
+      <div class="glass-card p-5 rounded-2xl">
+        <div class="w-8 h-8 rounded-full bg-amber-500 text-black font-bold text-sm flex items-center justify-center mx-auto mb-3">2</div>
+        <h3 class="font-semibold text-sm mb-1">Telegram App Open Hoga</h3>
+        <p class="text-xs text-zinc-400">Seedha hamare official private channel ka invite khul jayega.</p>
+      </div>
+      <div class="glass-card p-5 rounded-2xl">
+        <div class="w-8 h-8 rounded-full bg-amber-500 text-black font-bold text-sm flex items-center justify-center mx-auto mb-3">3</div>
+        <h3 class="font-semibold text-sm mb-1">"Join" Par Tap Karein</h3>
+        <p class="text-xs text-zinc-400">Channel join karte hi saari latest movies ka access mil jayega.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Final CTA Banner -->
+  <section class="py-12 px-4">
+    <div class="max-w-3xl mx-auto rounded-3xl bg-gradient-to-r from-zinc-900 via-amber-950/30 to-zinc-900 border border-amber-500/30 p-7 sm:p-10 text-center shadow-2xl">
+      <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">
+        Aaj Hi Apna Entertainment Upgrade Karein
+      </h2>
+      <p class="text-xs sm:text-sm text-zinc-300 max-w-lg mx-auto mb-6">
+        Private link kabhi bhi expire ho sakta hai. Abhi button par click karein aur hamare VIP movie family ka hissa banein.
+      </p>
+      <a 
+        href="https://t.me/+uE2l0e7MYGI4NjJl" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }"
+        class="tg-btn-premium inline-flex items-center justify-center gap-3 py-4 px-8 rounded-2xl font-bold text-base sm:text-lg text-white transition active:scale-95"
+      >
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+          <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        <span>Join Telegram Channel Now</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-6 px-4 text-center text-xs text-zinc-500">
+    <p>© 2026 CineVerse VIP Hub. All Rights Reserved.</p>
+    <p class="mt-1 text-[11px] text-zinc-600">Disclaimer: This page only redirects users to our official Telegram community.</p>
+  </footer>
 
 </body>
 </html>
